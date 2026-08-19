@@ -1,0 +1,47 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Microservicio Hello</title>
+
+    <!-- CDN para íconos de Font Awesome (GitHub, Docker, etc.) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous"
+    />
+
+    <!-- Estilos CSS locales -->
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>¡Bienvenido!</h1>
+
+      <p class="greeting">Soy <span th:text="${nombre}">Usuario</span></p>
+
+      <!-- Sección de enlaces e íconos -->
+      <div class="social-links">
+        <a
+          href="https://github.com/aniapalominoq/microservicio-hello"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="icon-link"
+          title="GitHub"
+        >
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a
+          href="https://hub.docker.com/repositories/melaniapq1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="icon-link"
+          title="DockerHub"
+        >
+          <i class="fa-brands fa-docker"></i>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
