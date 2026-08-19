@@ -1,7 +1,7 @@
 # 🌸 Microservicio Hello (Spring Boot + Docker)
 
 
-Este es un proyecto educativo de ejemplo que implementa un microservicio web básico utilizando **Spring Boot**, **Java 21** y **Gradle**. La aplicación expone un endpoint REST que devuelve un saludo personalizado y está completamente contenedorizada mediante **Docker**.
+Este es un proyecto que implementa un microservicio web básico utilizando **Spring Boot**, **Java 21** y **Gradle**. La aplicación expone un endpoint REST que devuelve un saludo personalizado y está completamente contenedorizada mediante **Docker**.
 
 
 ---
